@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0187/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西征記金鄉焦氏山數百里有漢司隸校尉曾峻冢前有石祠堂中四壁青石隱起自書契以來忠臣孝子孔子七十二人形像皆刻石紀之嵩高山東太室西少室相去七十里嵩高總名也洛陽建春門外迎道北有白社董威輩所住也去門二里白社有牛馬市即嵇公臨刑處也
+  hash: sha256:d9f5c79f0cb0c20c03be3836071f8f3b080b756d0fda14488cfe6fd025f17940
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2k0187_CHANT_001-1a.1-h}
+metadata:
+  title: 西征記
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0187.xml
+hash: sha256:705467b47895020d89604ddf844e1589b5f0c9a1f6bc28f93bf55ce604df97fc

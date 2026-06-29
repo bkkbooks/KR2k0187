@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR2k0187/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2k0187/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西征記
+  identifiers:
+    krp: KR2k0187
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0187.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0187_001-CHANT.yaml, hash: 'sha256:705467b47895020d89604ddf844e1589b5f0c9a1f6bc28f93bf55ce604df97fc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0187_001-CHANT.markers.yaml, hash: 'sha256:8c0491714180c0812894ac68f0fb635ab8bcb9b38577374769636af07c8e2321'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR2k0187_CHANT_001-1a.1-h, span: [body, 0, 108]}
+  label: 西征記
+  type: section
+  level: 1
+hash: sha256:45411ed2fc0de595ac33c71fb6a5f2f10d96aa23653b7c7ff56d4d91d0fd068f
