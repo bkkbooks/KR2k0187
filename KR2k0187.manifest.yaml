@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0187/v1
 canonical_location: https://kanripo.org/bkk/KR2k0187/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 西征記
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 西征記
   type: section
   level: 1
-hash: sha256:b127fde8ce7ef824a92f59ed4f8477a3a427e19de85d5bcb3dd117b0ec473be7
+hash: sha256:58978ee623a914386a1a7fa7c1a643744d81f6a9b02de95c6e5533215c421f37
